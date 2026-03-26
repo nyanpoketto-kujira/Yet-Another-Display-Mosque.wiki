@@ -1,5 +1,7 @@
 # 🕋 Al-Ye'AnDiMo (Alhamdulillah It's Yet Another Display Mosque) Wiki
 
+[English](Home-EN) | **Bahasa Indonesia**
+
 Selamat datang di Wiki teknis **Al-Ye'AnDiMo**. Proyek ini adalah sistem display informasi masjid modern yang dibangun dengan **Svelte 5** dan **SvelteKit**.
 
 ## 📖 Navigasi Wiki
@@ -11,10 +13,9 @@ Selamat datang di Wiki teknis **Al-Ye'AnDiMo**. Proyek ini adalah sistem display
 ---
 
 ## 🚀 Visi Proyek
-YADM dirancang untuk memberikan tampilan yang "vibe-centric" (estetik dan menenangkan) namun tetap fungsional dan mudah dikelola bahkan oleh orang awam melalui Panel Admin yang responsif.
+Al-Ye'AnDiMo adalah dirancang untuk memberikan tampilan yang "vibe-centric" (estetik dan menenangkan) namun tetap fungsional dan mudah dikelola bahkan oleh orang awam melalui Panel Admin yang responsif.
 
 ### Fitur Unggulan:
 - **Zero-Refresh Sync**: Menggunakan SSE (Server-Sent Events) agar perubahan di Admin langsung muncul di TV.
 - **Runes Power**: Memanfaatkan Svelte 5 Runes untuk reaktivitas yang super cepat dan kode yang bersih.
 - **Offline First**: Setelah koordinat diatur, sistem bisa berjalan tanpa internet (jadwal dihitung lokal).
-*(Catatan: Fitur Kas masih dalam tahap pengembangan aktif, tapi sudah bisa dicoba di build terbaru)*
