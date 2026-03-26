@@ -1,6 +1,6 @@
 # 📡 Dokumentasi API
 
-Berikut adalah endpoint utama yang digunakan oleh YADM:
+Berikut adalah endpoint utama yang digunakan oleh Al-Ye'AnDiMo:
 
 ### ⚙️ Settings
 - **GET** `/api/settings`: Mengambil konfigurasi saat ini.

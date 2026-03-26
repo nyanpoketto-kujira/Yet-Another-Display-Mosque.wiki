@@ -1,10 +1,10 @@
 # 🕌 Logika Jadwal Sholat (Prayer Logic)
 
-Bagian ini menjelaskan bagaimana YADM menghitung jadwal sholat dan mengelola transisi mode display.
+Bagian ini menjelaskan bagaimana Al-Ye'AnDiMo menghitung jadwal sholat dan mengelola transisi mode display.
 
 ## 🧮 Algoritma Perhitungan
 
-YADM menggunakan library [adhan-js](https://github.com/batoulapps/adhan-js) dengan konfigurasi berikut:
+Al-Ye'AnDiMo menggunakan library [adhan-js](https://github.com/batoulapps/adhan-js) dengan konfigurasi berikut:
 
 - **Metode Kalkulasi**: `CalculationMethod.Singapore()` (Sesuai standar MABIMS yang digunakan di Indonesia, Malaysia, Brunei, dan Singapura).
 - **Koordinat**: Diambil dari `settings.lat` dan `settings.lng`.

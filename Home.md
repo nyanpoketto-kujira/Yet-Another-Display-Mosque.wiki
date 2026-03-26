@@ -1,6 +1,6 @@
-# 🕋 YADM (Yet Another Display Mosque) Wiki
+# 🕋 Al-Ye'AnDiMo (Alhamdulillah It's Yet Another Display Mosque) Wiki
 
-Selamat datang di Wiki teknis **YADM**. Proyek ini adalah sistem display informasi masjid modern yang dibangun dengan **Svelte 5** dan **SvelteKit**.
+Selamat datang di Wiki teknis **Al-Ye'AnDiMo**. Proyek ini adalah sistem display informasi masjid modern yang dibangun dengan **Svelte 5** dan **SvelteKit**.
 
 ## 📖 Navigasi Wiki
 1. [Ringkasan Teknis](Technical-Overview) - Cara kerja sistem, SSE, dan state management.

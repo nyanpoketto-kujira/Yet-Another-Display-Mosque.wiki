@@ -4,7 +4,7 @@ Bagian ini menjelaskan arsitektur sistem dan bagaimana komponen-komponen utama s
 
 ## 📡 Sinkronisasi Real-Time (SSE)
 
-YADM menggunakan **Server-Sent Events (SSE)** untuk menjaga sinkronisasi antara **Panel Admin** dan **Main Display**. Berbeda dengan *polling* atau *websocket*, SSE lebih ringan dan searah (Server ke Client), sangat cocok untuk display pasif seperti TV Masjid.
+Al-Ye'AnDiMo menggunakan **Server-Sent Events (SSE)** untuk menjaga sinkronisasi antara **Panel Admin** dan **Main Display**. Berbeda dengan *polling* atau *websocket*, SSE lebih ringan dan searah (Server ke Client), sangat cocok untuk display pasif seperti TV Masjid.
 
 - **Endpoint**: `/api/events`
 - **Mekanisme**:
