@@ -17,3 +17,4 @@ YADM dirancang untuk memberikan tampilan yang "vibe-centric" (estetik dan menena
 - **Zero-Refresh Sync**: Menggunakan SSE (Server-Sent Events) agar perubahan di Admin langsung muncul di TV.
 - **Runes Power**: Memanfaatkan Svelte 5 Runes untuk reaktivitas yang super cepat dan kode yang bersih.
 - **Offline First**: Setelah koordinat diatur, sistem bisa berjalan tanpa internet (jadwal dihitung lokal).
+*(Catatan: Fitur Kas masih dalam tahap pengembangan aktif, tapi sudah bisa dicoba di build terbaru)*
