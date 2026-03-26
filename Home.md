@@ -3,10 +3,10 @@
 Selamat datang di Wiki teknis **YADM**. Proyek ini adalah sistem display informasi masjid modern yang dibangun dengan **Svelte 5** dan **SvelteKit**.
 
 ## 📖 Navigasi Wiki
-1. [[Technical-Overview|Ringkasan Teknis]] - Cara kerja sistem, SSE, dan state management.
-2. [[API-Documentation|Dokumentasi API]] - Endpoint yang tersedia untuk integrasi eksternal.
-3. [[Developer-Guide|Panduan Pengembang]] - Cara setup environment, build, dan berkontribusi.
-4. [[Prayer-Logic|Logika Jadwal Sholat]] - Detail kalkulasi waktu sholat dan mode display.
+1. [Ringkasan Teknis](Technical-Overview) - Cara kerja sistem, SSE, dan state management.
+2. [Dokumentasi API](API-Documentation) - Endpoint yang tersedia untuk integrasi eksternal.
+3. [Panduan Pengembang](Developer-Guide) - Cara setup environment, build, dan berkontribusi.
+4. [Logika Jadwal Sholat](Prayer-Logic) - Detail kalkulasi waktu sholat dan mode display.
 
 ---
 
